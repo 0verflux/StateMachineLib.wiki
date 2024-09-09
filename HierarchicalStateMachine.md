@@ -1,5 +1,6 @@
 ## Definition
-Represents a hierarchical state machine class that handles nested states and hierarchical transitions.
+Represents a hierarchical state machine class that manages state transitions, in a form of hierarchy.\
+This composite state structure allows it to form a hierarchy, enabling complex state behaviors such as entering/exiting nested states, or updating nested states.
 ```cpp
 template<class TContext>
 class HierarchicalStateMachine;
