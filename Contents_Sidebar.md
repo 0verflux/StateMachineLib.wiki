@@ -7,27 +7,27 @@
 → [transitionTo()](FiniteStateMachine-transitionTo())\
 → [update()](FiniteStateMachine-update())
 
-[**Hierarchical State Machine (HSM)**](google.com)\
-→ [State](google.com)\
-→ [ctor()](google.com)\
-→ [isInState()](google.com)\
-→ [transitionTo()](google.com)\
-→ [update()](google.com)
+[**Hierarchical State Machine (HSM)**](HierarchicalStateMachine)\
+→ [State](HierarchicalStateMachine-State)\
+→ [ctor()](HierarchicalStateMachine-ctor())\
+→ [isInState()](HierarchicalStateMachine-isInState())\
+→ [transitionTo()](HierarchicalStateMachine-transitionTo())\
+→ [update()](HierarchicalStateMachine-update())
 
-[**State Base**](google.com)\
-→ [ctor()](google.com)\
-→ [is()](google.com)\
-→ [enter()](google.com)\
-→ [update()](google.com)\
-→ [exit()](google.com)
+[**State Base**](StateBase)\
+→ [ctor()](StateBase-ctor())\
+→ [is()](StateBase-is())\
+→ [enter()](StateBase-enter())\
+→ [update()](StateBase-update())\
+→ [exit()](StateBase-exit())
 
-[**State Machine Handler**](google.com)\
-→ [ctor()](google.com)\
-→ [getNextState()](google.com)\
-→ [getActiveState()](google.com)\
-→ [isInState()](google.com)\
-→ [setNextState()](google.com)\
-→ [queueTransition()](google.com)\
-→ [beginTransitionQueue()](google.com)\
-→ [endTransitionQueue()](google.com)\
-→ [execute()](google.com)
+[**State Machine Handler**](StateMachineHandler)\
+→ [ctor()](StateMachineHandler-ctor())\
+→ [getNextState()](StateMachineHandler-getNextState())\
+→ [getActiveState()](StateMachineHandler-getActiveState())\
+→ [isInState()](StateMachineHandler-isInState())\
+→ [setNextState()](StateMachineHandler-setNextState())\
+→ [queueTransition()](StateMachineHandler-queueTransition())\
+→ [beginTransitionQueue()](StateMachineHandler-beginTransitionQueue())\
+→ [endTransitionQueue()](StateMachineHandler-endTransitionQueue())\
+→ [execute()](StateMachineHandler-execute())
