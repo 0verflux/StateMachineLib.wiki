@@ -1,6 +1,6 @@
 [**Overview**](google.com)
 
-[**Internal Classes**](google.com)
+[**Internal Objects**](google.com)
 
 [**Finite State Machine (FSM)**](google.com)
 - [State class](google.com)
