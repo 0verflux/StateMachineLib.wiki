@@ -1,11 +1,11 @@
 [**Overview**](google.com)
 
-[**Finite State Machine (FSM)**](google.com)\
-→ [State](google.com)\
-→ [ctor()](google.com)\
-→ [isInState()](google.com)\
-→ [transitionTo()](google.com)\
-→ [update()](google.com)
+[**Finite State Machine (FSM)**](FiniteStateMachine)\
+→ [State](FiniteStateMachine-State)\
+→ [ctor()](FiniteStateMachine-ctor())\
+→ [isInState()](FiniteStateMachine-isInState())\
+→ [transitionTo()](FiniteStateMachine-transitionTo())\
+→ [update()](FiniteStateMachine-update())
 
 [**Hierarchical State Machine (HSM)**](google.com)\
 → [State](google.com)\
