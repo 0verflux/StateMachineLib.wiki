@@ -11,6 +11,6 @@ struct FiniteStateMachine<TContext>::State : StateBase<TContext>
 **Inheritance**\
 ➤ [`StateBase<TContext>`](https://github.com/0verflux/StateMachine/wiki/StateBase) → `FiniteStateMachine<TContext>::State`
 
-# Constructors
+### Constructors
 - [`FiniteStateMachine<TContext>::State(StateCallback<TContext>, StateCallback<TContext>, StateCallback<TContext>)`](https://github.com/0verflux/StateMachine/wiki/FiniteStateMachine-State-ctor())
   - Initializes a `FiniteStateMachine<TContext>::State` instance.
