@@ -1,3 +1,4 @@
+## Definition
 Checks if the state machine is currently in the specified state.
 
 ```cpp
