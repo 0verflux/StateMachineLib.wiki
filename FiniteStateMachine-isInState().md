@@ -2,8 +2,11 @@
 Checks if the state machine is currently in the specified state.
 
 ```cpp
+template<class TContext>
 bool isInState(FiniteStateMachine<TContext>::State& state) const
 ```
+### Type Parameters
+- `TContext`: The type of the context, which holds data or behavior relevant to the state machine.
 
 ### Parameters
 - `state`: The state to be compared.
