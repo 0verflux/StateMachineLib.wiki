@@ -17,8 +17,19 @@ Useful for controlling flow based on the state machine's active state.
 ### Usage
 ```cpp
 
-struct FooContext; // implementation omitted for brevity
+auto ctx = static_cast<int>(5);
+auto fsm = FiniteStateMachine<int>(&ctx);
 
-auto fooContext = FooContext();
-auto autoFooStateMachine = FiniteStateMachine<FooContext>(&fooContext);
+auto state1 = FiniteStateMachine<int>::State(state1_enter, state1_update, state1_exit);
+auto state2 = FiniteStateMachine<int>::State(state2_enter, state2_update, nullptr);
+...
+
+if (fsm.isInState(state1))
+{
+    /* do something */
+}
+else if (fsm.isInState(state2))
+{
+    /* do something */
+}
 ```
