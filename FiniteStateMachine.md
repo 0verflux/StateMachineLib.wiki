@@ -3,8 +3,8 @@ Represents a finite state machine class that manages the transitions and executi
 template<class TContext>
 class FiniteStateMachine;
 ```
-## Type Parameters
-**`TContext`**: The type of the context, which holds data or behavior relevant to the state machine.
+**Type Parameters**
+- **`TContext`**: The type of the context, which holds data or behavior relevant to the state machine.
 
 # Definitions
 | | |
