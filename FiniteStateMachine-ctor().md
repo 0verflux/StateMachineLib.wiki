@@ -1,3 +1,4 @@
+## Definition
 Initializes a `FiniteStateMachine<TContext>` instance that has a specified context.
 
 ```cpp
