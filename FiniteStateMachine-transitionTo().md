@@ -2,8 +2,11 @@
 Transitions the state machine to a specified state.
 
 ```cpp
+template<class TContext>
 void transitionTo(FiniteStateMachine<TContext>::State& state, bool immediate = false);
 ```
+### Type Parameters
+- `TContext`: The type of the context, which holds data or behavior relevant to the state machine.
 
 ### Parameters
 - `state`: The state to transition to.
