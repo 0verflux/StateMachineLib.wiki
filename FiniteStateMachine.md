@@ -1,4 +1,3 @@
-# Overview
 Represents a finite state machine class that manages the transitions and execution of states.
 ```cpp
 template<class TContext>
