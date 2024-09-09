@@ -12,7 +12,7 @@ class FiniteStateMachine;
 
 # Constructors
 - [`FiniteStateMachine<TContext>(TContext*)`](https://github.com/0verflux/StateMachine/wiki/FiniteStateMachine-ctor())
-  - Initializes a `FiniteStateMachine<TContext>` instance.
+  - Initializes a `FiniteStateMachine<TContext>` instance that has a specified context.
 
 # Functions
 - [`isInState(FiniteStateMachine<TContext>::State&)`](https://github.com/0verflux/StateMachine/wiki/FiniteStateMachine-isInState())
