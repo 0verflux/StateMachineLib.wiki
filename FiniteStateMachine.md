@@ -21,4 +21,4 @@ class FiniteStateMachine;
 - [`transitionTo(FiniteStateMachine<TContext>::State&, bool = false)`](https://github.com/0verflux/StateMachine/wiki/FiniteStateMachine-transitionTo())
   - Transitions the state machine to a specified state.
 - [`update()`](https://github.com/0verflux/StateMachine/wiki/FiniteStateMachine-update())
-  - Processes the state machine's update cycle
+  - Processes the state machine's update cycle.
