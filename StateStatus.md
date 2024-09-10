@@ -1,6 +1,11 @@
 ## Definition
-An enum representing the status of a state within the state machine
+An enum of type `uint8_t` representing the status of a state within the state machine
 
+```cpp
+enum struct StateStatus : uint8_t
+```
+
+### Items
 - **`Entering`**
   - The state is in the process of being entered.
   - Value: `1`
