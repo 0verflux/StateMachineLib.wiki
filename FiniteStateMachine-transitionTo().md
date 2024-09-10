@@ -19,9 +19,24 @@ The current state's exit logic and the next state's enter logic are queued as pa
 
 ### Usage
 ```cpp
-fsm.transitionTo(state1); // queues state1, to be executed in the next update cycle
+struct FooContext
+{
+...
+static FiniteStateMachine<FooContext>::State state1;
+static FiniteStateMachine<FooContext>::State state2;
 
-fsm.transitionTo(state1, true); // immediately transitions to state1, without the need to queue and wait for the next update cycle
+FiniteStateMachine<FooContext>* fsm = nullptr;
+...
+};
+
+auto ctx = FooContext();
+auto fsm = FiniteStateMachine<FooContext>(&ctx);
+
+ctx.fsm = &fsm;
+
+fsm.transitionTo(FooContext::state1); // queues state1, to be executed in the next update cycle
+
+fsm.transitionTo(FooContext::state1, true); // immediately transitions to state1, without the need to queue and wait for the next update cycle
 
 // if used within a callback, it's best to only use a single call of 'transitionTo()'
 static void update(FooContext* const ctx)
