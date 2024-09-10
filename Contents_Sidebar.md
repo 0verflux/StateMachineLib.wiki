@@ -1,5 +1,9 @@
 [**Overview**](Home)
 
+**Common Types**\
+→ [StateStatus (enum)](StateStatus)\
+→ [StateCallback (alias)](StateCallback)
+
 [**Finite State Machine (FSM)**](FiniteStateMachine)\
 → [State](FiniteStateMachine-State)\
 → [ctor()](FiniteStateMachine-ctor())\
