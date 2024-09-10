@@ -6,7 +6,7 @@ void update();
 ```
 
 ### Remarks
-The `update` method should be placed in a loop iteration (in enviroments like Arduino). It processes any queued state transitions and calls the current state's `update` callback.
+The `update` method should be placed in a loop iteration (in environments like Arduino). It processes any queued state transitions and calls the current state's `update` callback.
 
 ### Usage
 ```cpp
