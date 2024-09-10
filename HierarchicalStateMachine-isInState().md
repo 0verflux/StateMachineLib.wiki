@@ -31,7 +31,7 @@ HierarchicalStateMachine<FooContext>* hsm = nullptr;
 };
 
 auto ctx = FooContext();
-auto hsm = HierarchicalStateMachine<FooContext>(&ctx);
+auto hsm = HierarchicalStateMachine<FooContext>(&ctx, true);
 ctx.hsm = &hsm;
 
 HierarchicalStateMachine<FooContext>::State FooContext::state1(nullptr, state1_enter, state1_update, state1_exit);
@@ -97,7 +97,7 @@ static void state3_update(FooContext* const ctx)
 
 ```
 
-the above code will result to: (assuming S3 is the initial state, and deep transition is enabled)
+the above code will result to: (assuming S3 is the initial state)
 ```
 S1 ENTER
 S2 ENTER
