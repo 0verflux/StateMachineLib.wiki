@@ -1,5 +1,5 @@
 ## Definition
-An alias for a callback function to be executed during state transitions
+An alias for a callback function that is used on [`StateBase<TContext>`](https://github.com/0verflux/StateMachine/wiki/StateBase).
 
 ```cpp
 template<class TContext>
