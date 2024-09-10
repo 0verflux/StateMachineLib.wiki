@@ -14,7 +14,7 @@ HierarchicalStateMachine(TContext* context, bool handleDeepTransition = false)
 ### Remarks
 If `handleDeepTransition` is true, transitions from lower-level states to higher-level states will cause the state to exit and re-enter, instead of just reusing the existing state. 
 
-[Deep transition](https://github.com/0verflux/statemachine/wiki/hierarchicalstatemachine-transitionto()) execution can be viewed here for more details.
+[Deep transition](https://github.com/0verflux/statemachine/wiki/hierarchicalstatemachine-transitionto()#Usage) execution can be viewed here for more details.
 
 ### Usage
 ```cpp
