@@ -1,5 +1,5 @@
 ## Definition
-An enum of type `uint8_t` representing the status of a state within the state machine
+An enum of type `uint8_t` representing the status of a state.
 
 ```cpp
 enum struct StateStatus : uint8_t
